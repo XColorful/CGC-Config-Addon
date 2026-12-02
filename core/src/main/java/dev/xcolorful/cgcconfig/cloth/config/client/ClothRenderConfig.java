@@ -97,6 +97,13 @@ public class ClothRenderConfig {
                         .build()
         );
         renderConfig.addEntry(
+                entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.render.hide_surrounding_gun"), RenderConfig.HIDE_SURROUNDING_GUN.get())
+                        .setTooltip(Component.translatable("config.cgcconfig.render.hide_surrounding_gun.desc"))
+                        .setDefaultValue(true)
+                        .setSaveConsumer(newValue -> RenderConfig.HIDE_SURROUNDING_GUN.set(newValue))
+                        .build()
+        );
+        renderConfig.addEntry(
                 entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.render.enable_laser_fade_out"), RenderConfig.ENABLE_LASER_FADE_OUT.get())
                         .setTooltip(Component.translatable("config.cgcconfig.render.enable_laser_fade_out.desc"))
                         .setDefaultValue(true)
