@@ -32,5 +32,19 @@ public class ClothOtherConfig {
                         .setSaveConsumer(newValue -> OtherConfig.SERVER_HITBOX_LATENCY_MAX_SAVE_MS.set(newValue))
                         .build()
         );
+        otherConfig.addEntry(
+                entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.other.try_legacy_pack_transformation"), OtherConfig.TRY_LEGACY_PACK_TRANSFORMATION.get())
+                        .setTooltip(Component.translatable("config.cgcconfig.other.try_legacy_pack_transformation.desc"))
+                        .setDefaultValue(true)
+                        .setSaveConsumer(newValue -> OtherConfig.TRY_LEGACY_PACK_TRANSFORMATION.set(newValue))
+                        .build()
+        );
+        otherConfig.addEntry(
+                entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.other.enable_scope_zeroing_inference"), OtherConfig.ENABLE_SCOPE_ZEROING_INFERENCE.get())
+                        .setTooltip(Component.translatable("config.cgcconfig.other.enable_scope_zeroing_inference.desc"))
+                        .setDefaultValue(true)
+                        .setSaveConsumer(newValue -> OtherConfig.ENABLE_SCOPE_ZEROING_INFERENCE.set(newValue))
+                        .build()
+        );
     }
 }

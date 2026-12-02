@@ -18,5 +18,12 @@ public class ClothShooterConfig {
                         .setSaveConsumer(newValue -> ShooterConfig.CREATIVE_MODE_INFINITE_FEED.set(newValue))
                         .build()
         );
+        shooterConfig.addEntry(
+                entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.shooter.enable_weight_modifier"), ShooterConfig.ENABLE_WEIGHT_MODIFIER.get())
+                        .setTooltip(Component.translatable("config.cgcconfig.shooter.enable_weight_modifier.desc"))
+                        .setDefaultValue(false)
+                        .setSaveConsumer(newValue -> ShooterConfig.ENABLE_WEIGHT_MODIFIER.set(newValue))
+                        .build()
+        );
     }
 }
