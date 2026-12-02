@@ -28,6 +28,7 @@ public class ClothClientModConfig {
                 ClothRenderConfig.init(builder, entryBuilder);
                 ClothResourceConfig.init(builder, entryBuilder);
                 ClothSoundConfig.init(builder, entryBuilder);
+                ClothTrainerConfig.init(builder, entryBuilder);
                 ClothZoomConfig.init(builder, entryBuilder);
             }
 
