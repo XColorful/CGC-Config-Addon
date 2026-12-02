@@ -50,6 +50,13 @@ public class ClothSyncConfig {
 
         SubCategoryBuilder baseMultiplier = entryBuilder.startSubCategory(Component.translatable("config.cgcconfig.sync.base_multiplier"));
         baseMultiplier.add(
+                entryBuilder.startDoubleField(Component.translatable("config.cgcconfig.sync.base_multiplier.projectile_speed_multiplier"), SyncConfig.PROJECTILE_SPEED_MULTIPLIER.get())
+                        .setTooltip(Component.translatable("config.cgcconfig.sync.base_multiplier.projectile_speed_multiplier.desc"))
+                        .setDefaultValue(1.0).setMin(0.01).setMax(20.0)
+                        .setSaveConsumer(newValue -> SyncConfig.PROJECTILE_SPEED_MULTIPLIER.set(newValue))
+                        .build()
+        );
+        baseMultiplier.add(
                 entryBuilder.startDoubleField(Component.translatable("config.cgcconfig.sync.base_multiplier.damage_base_multiplier"), SyncConfig.DAMAGE_BASE_MULTIPLIER.get())
                         .setTooltip(Component.translatable("config.cgcconfig.sync.base_multiplier.damage_base_multiplier.desc"))
                         .setDefaultValue(1.0).setMin(0.0).setMax(Double.MAX_VALUE)
@@ -73,7 +80,7 @@ public class ClothSyncConfig {
         baseMultiplier.add(
                 entryBuilder.startDoubleField(Component.translatable("config.cgcconfig.sync.base_multiplier.weight_speed_multiplier"), SyncConfig.WEIGHT_SPEED_MULTIPLIER.get())
                         .setTooltip(Component.translatable("config.cgcconfig.sync.base_multiplier.weight_speed_multiplier.desc"))
-                        .setDefaultValue(0.015).setMin(-1.0).setMax(Double.MAX_VALUE)
+                        .setDefaultValue(0.015).setMin(0.0).setMax(Double.MAX_VALUE)
                         .setSaveConsumer(newValue -> SyncConfig.WEIGHT_SPEED_MULTIPLIER.set(newValue))
                         .build()
         );

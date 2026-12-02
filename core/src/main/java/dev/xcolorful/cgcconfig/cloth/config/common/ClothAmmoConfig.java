@@ -28,13 +28,6 @@ public class ClothAmmoConfig {
                         .build()
         );
         ammoConfig.addEntry(
-                entryBuilder.startDoubleField(Component.translatable("config.cgcconfig.ammo.global_bullet_speed_modifier"), AmmoConfig.GLOBAL_BULLET_SPEED_MODIFIER.get())
-                        .setTooltip(Component.translatable("config.cgcconfig.ammo.global_bullet_speed_modifier.desc"))
-                        .setDefaultValue(1.0).setMin(0.01).setMax(20.0)
-                        .setSaveConsumer(newValue -> AmmoConfig.GLOBAL_BULLET_SPEED_MODIFIER.set(newValue))
-                        .build()
-        );
-        ammoConfig.addEntry(
                 entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.ammo.ignite_block"), AmmoConfig.IGNITE_BLOCK.get())
                         .setTooltip(Component.translatable("config.cgcconfig.ammo.ignite_block.desc"))
                         .setDefaultValue(true)
