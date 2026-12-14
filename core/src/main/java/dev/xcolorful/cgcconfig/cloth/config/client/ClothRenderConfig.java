@@ -34,6 +34,13 @@ public class ClothRenderConfig {
                         .build()
         );
         renderConfig.addEntry(
+                entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.render.render_first_person_armor"), RenderConfig.RENDER_FIRST_PERSON_ARMOR.get())
+                        .setTooltip(Component.translatable("config.cgcconfig.render.render_first_person_armor.desc"))
+                        .setDefaultValue(true)
+                        .setSaveConsumer(newValue -> RenderConfig.RENDER_FIRST_PERSON_ARMOR.set(newValue))
+                        .build()
+        );
+        renderConfig.addEntry(
                 entryBuilder.startBooleanToggle(Component.translatable("config.cgcconfig.render.render_first_person_invisible_arm"), RenderConfig.RENDER_FIRST_PERSON_INVISIBLE_ARM.get())
                         .setTooltip(Component.translatable("config.cgcconfig.render.render_first_person_invisible_arm.desc"))
                         .setDefaultValue(false)

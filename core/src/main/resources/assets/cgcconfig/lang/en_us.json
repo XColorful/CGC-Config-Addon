@@ -27,6 +27,8 @@
   "config.cgcconfig.render.disable_gun_tilting.desc": "Whether to disable gun tilting while crouching",
   "config.cgcconfig.render.enable_first_person_bullet_tracer": "Enable first person bullet tracer",
   "config.cgcconfig.render.enable_first_person_bullet_tracer.desc": "Whether to render the first-person bullet tracer",
+  "config.cgcconfig.render.render_first_person_armor": "Render first person armor",
+  "config.cgcconfig.render.render_first_person_armor.desc": "Whether to render first-person arm armor",
   "config.cgcconfig.render.render_first_person_invisible_arm": "Render first person invisible arm",
   "config.cgcconfig.render.render_first_person_invisible_arm.desc": "Whether to render the first-person arm while invisible",
   "config.cgcconfig.render.replace_vanilla_crosshair": "Replace vanilla crosshair",
